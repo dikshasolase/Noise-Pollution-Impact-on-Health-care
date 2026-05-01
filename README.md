@@ -1,6 +1,6 @@
 # Noise-Pollution-Impact-on-Health-care
 
-📌 Project Overview
+#📌 Project Overview
 
 This project focuses on analyzing the impact of noise pollution in healthcare environments, particularly hospitals and medical facilities. Noise is often overlooked but plays a critical role in patient recovery, staff efficiency, and overall healthcare quality.
 
@@ -20,7 +20,8 @@ Tools: Jupyter Notebook, VS Code
 
 Version Control: Git & GitHub
 
-📊 Workflow
+
+#📊 Workflow
 
 Data collection (noise levels / survey data)
 
